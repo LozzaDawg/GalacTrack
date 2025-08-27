@@ -1,0 +1,160 @@
+body {
+    background-color: #b0edf1;
+    font-family: Arial, sans-serif;
+    color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 800px;
+    /* padding: 10px; */
+
+    /* background-image: url('../imgs/galaxy.jpg');
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: 100% 100%; */
+}
+
+input {
+  width: 80%;
+}
+
+header {
+  background-color: #3a997a;
+  width: 100%;
+  height: 10%;
+}
+#leftHeader{
+  float: left;
+  background-color: #307961;
+}
+#middleHeader{
+  overflow: hidden;
+}
+#rightHeader{
+  background-color: #26d59c;
+  float: right;
+}
+
+h2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+* {
+	margin: 0;
+	padding: 0;
+	list-style-type: none;
+}
+
+nav {
+  background-color: #1E1F25;
+  /* display: flex; */
+  /* justify-content: space-evenly; */
+  .menuItems {
+    list-style: none;
+    display: flex;
+
+    li {
+      margin: 30px;
+
+      a {
+        text-decoration: none;
+        color: #8f8f8f;
+        font-size: 24px;
+        font-weight: 400;
+        transition: all 1.9s ease-in-out;
+        position: relative;
+
+        &::before {
+          content: attr(data-item);
+          transition: 1.9s;
+          color: #54ff6a;
+          position: absolute;
+          top: 0;
+          bottom: 0;
+          left: 0;
+          right: 0;
+          width: 0;
+          overflow: hidden;
+        }
+
+        &:hover {
+          &::before {
+            width: 100%;
+            transition: all 0.1s ease-in-out;
+          }
+        }
+      }
+    }
+  }
+}
+
+.categoryBody {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: space-evenly;
+    color: black;
+    gap: 10px;
+    flex-wrap: wrap;
+    background-color: #2f709f;
+    width: 95%
+}
+
+.tutorialBody {
+    background-color: #906582;
+    width: 95%;
+}
+
+.category {
+    background-color: #5b2654;
+    margin: 20px;
+    margin-right: 5px;
+    margin-left: 5px;
+    padding: 10px;
+    min-width: 140px;
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.task {
+    display: flex;
+    justify-content: space-between;
+    margin: 5px 0;
+}
+.fill {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #4CAF50;
+    transform-origin: bottom;
+    transform: scaleY(0);
+    transition: transform 0.5s ease;
+
+}
+.completed {
+    background-color: #72A98F;
+    color: white;
+}
+.grad {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 4px solid #993c8a;
+    /* position: relative; */
+    overflow: hidden;
+    border-radius: 50%;
+    background-color: #a87cc7;
+}
+
+.newTaskButton {
+
+}
+
+.textboxWithButton {
+  display: flex;
+  justify-content: center;
+}
